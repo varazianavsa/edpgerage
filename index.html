@@ -3,8 +3,8 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <title>EDP Gerage</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>    
+    <title>EDP-Gerage</title>
   </head>
   <body>
     <!-- header -->
@@ -28,27 +28,27 @@
         <nav aria-label="Global" class="hidden md:block">
           <ul class="flex items-center gap-6 text-sm">
             <li>
-              <a class="text-gray-500 transition hover:text-gray-500/75" href="#"> About </a>
+              <a class="text-gray-500 transition hover:text-gray-500/75" href="about.html"> About </a>
             </li>
 
             <li>
-              <a class="text-gray-500 transition hover:text-gray-500/75" href="#"> Careers </a>
+              <a class="text-gray-500 transition hover:text-gray-500/75" href="Careers.html"> Careers </a>
             </li>
 
             <li>
-              <a class="text-gray-500 transition hover:text-gray-500/75" href="#"> History </a>
+              <a class="text-gray-500 transition hover:text-gray-500/75" href="History.html"> History </a>
             </li>
 
             <li>
-              <a class="text-gray-500 transition hover:text-gray-500/75" href="#"> Services </a>
+              <a class="text-gray-500 transition hover:text-gray-500/75" href="Services.html"> Services </a>
             </li>
 
             <li>
-              <a class="text-gray-500 transition hover:text-gray-500/75" href="#"> Projects </a>
+              <a class="text-gray-500 transition hover:text-gray-500/75" href="Projects.html"> Projects </a>
             </li>
 
             <li>
-              <a class="text-gray-500 transition hover:text-gray-500/75" href="#"> Blog </a>
+              <a class="text-gray-500 transition hover:text-gray-500/75" href="Blog.html"> Blog </a>
             </li>
           </ul>
         </nav>
@@ -61,7 +61,7 @@
             <span class="sr-only">Toggle dashboard menu</span>
 
             <img
-              src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?q=80&w=1770&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+              src="img/foto ayah.jpg"
               alt=""
               class="size-10 object-cover"
             />
@@ -81,7 +81,7 @@
               </a>
 
               <a
-                href="#"
+                href="My profile.html"
                 class="block rounded-lg px-4 py-2 text-sm text-gray-500 hover:bg-gray-50 hover:text-gray-700"
                 role="menuitem"
               >
@@ -98,7 +98,7 @@
             </div>
 
             <div class="p-2">
-              <form method="POST" action="#">
+              <form method="POST" action="#">          
                 <button
                   type="submit"
                   class="flex w-full items-center gap-2 rounded-lg px-4 py-2 text-sm text-red-700 hover:bg-red-50"
@@ -153,8 +153,9 @@
       <h2 class="text-xl font-bold text-gray-900 sm:text-3xl">EDP GERAGE</h2>
 
       <p class="mt-4 max-w-md text-gray-500">
-        Lorem ipsum, dolor sit amet consectetur adipisicing elit. Itaque praesentium cumque iure
-        dicta incidunt est ipsam, officia dolor fugit natus?
+        Jual beli mobil bekas berkualitas, harga terjangkau, dan proses cepat. Semua mobil sudah dicek kondisi mesin, interior, dan eksterior.
+         Cocok untuk kamu yang ingin beli mobil siap pakai atau menjual mobil lama dengan mudah dan aman.
+
       </p>
     </header>
 
@@ -180,14 +181,14 @@
     <div class="mt-4 lg:mt-8 lg:grid lg:grid-cols-4 lg:items-start lg:gap-8">
       <div class="hidden space-y-4 lg:block">
         <div>
-          <label for="SortBy" class="block text-xs font-medium text-gray-700"> Sort By </label>
+          <label for="SortBy" class="block text-xs font-medium text-gray-700"> Urutan Produk </label>
 
           <select id="SortBy" class="mt-1 rounded-sm border-gray-300 text-sm">
-            <option>Sort By</option>
-            <option value="Title, DESC">Title, DESC</option>
-            <option value="Title, ASC">Title, ASC</option>
-            <option value="Price, DESC">Price, DESC</option>
-            <option value="Price, ASC">Price, ASC</option>
+            <option>Urutan Produk</option>
+            <option value="Title, DESC">Produk Terbaru</option>
+            <option value="Title, ASC">Produk Termurah</option>
+            <option value="Price, DESC">Produk Termahal</option>
+            <option value="Price, ASC">Produk relavan</option>
           </select>
         </div>
 
@@ -201,7 +202,7 @@
               <summary
                 class="flex cursor-pointer items-center justify-between gap-2 p-4 text-gray-900 transition"
               >
-                <span class="text-sm font-medium"> Availability </span>
+                <span class="text-sm font-medium"> Nama Produk </span>
 
                 <span class="transition group-open:-rotate-180">
                   <svg
@@ -239,7 +240,7 @@
                         class="size-5 rounded-sm border-gray-300 shadow-sm"
                       />
 
-                      <span class="text-sm font-medium text-gray-700"> In Stock (5+) </span>
+                      <span class="text-sm font-medium text-gray-700"> Tersedia (5+) </span>
                     </label>
                   </li>
 
@@ -251,9 +252,7 @@
                         class="size-5 rounded-sm border-gray-300 shadow-sm"
                       />
 
-                      <span class="text-sm font-medium text-gray-700"> Pre Order (3+) </span>
-                    </label>
-                  </li>
+                      
 
                   <li>
                     <label for="FilterOutOfStock" class="inline-flex items-center gap-2">
@@ -263,7 +262,7 @@
                         class="size-5 rounded-sm border-gray-300 shadow-sm"
                       />
 
-                      <span class="text-sm font-medium text-gray-700"> Out of Stock (10+) </span>
+                      <span class="text-sm font-medium text-gray-700"> Hbis (10+) </span>
                     </label>
                   </li>
                 </ul>
@@ -276,7 +275,7 @@
               <summary
                 class="flex cursor-pointer items-center justify-between gap-2 p-4 text-gray-900 transition"
               >
-                <span class="text-sm font-medium"> Price </span>
+                <span class="text-sm font-medium"> harga </span>
 
                 <span class="transition group-open:-rotate-180">
                   <svg
@@ -301,7 +300,8 @@
                   <span class="text-sm text-gray-700"> The highest price is $600 </span>
 
                   <button type="button" class="text-sm text-gray-900 underline underline-offset-4">
-                    Reset
+                +
+                6    Reset
                   </button>
                 </header>
 
@@ -448,11 +448,59 @@
       </div>
 
       <div class="lg:col-span-3">
-        <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <li>
+            <a href="#c" class="group block overflow-hidden">
+              <img
+                src="img/mobilio.jpg"
+                alt=""
+                class="h-[350px] w-full object-cover transition duration-500 group-hover:scale-105 sm:h-[450px]"
+              />
+
+              <div class="relative bg-white pt-3">
+                <h3
+                  class="text-xs text-gray-700 group-hover:underline group-hover:underline-offset-4"
+                >
+                  Mobillio Type E 2015
+                </h3>
+
+                <p class="mt-2">
+                  <span class="sr-only"> Bisa Nego </span>
+
+                  <span class="tracking-wider text-gray-900">Rp.122.000.000  </span>
+                </p>
+              </div>
+            </a>
+          </li>
+
           <li>
             <a href="#" class="group block overflow-hidden">
               <img
-                src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80"
+                src="img/panter.jpg"
+                alt=""
+                class="h-[350px] w-full object-cover transition duration-500 group-hover:scale-105 sm:h-[450px]"
+              />
+
+              <div class="relative bg-white pt-3">
+                <h3
+                  class="text-xs text-gray-700 group-hover:underline group-hover:underline-offset-4"
+                >
+                  Isuzu panther LS 2000
+                </h3>
+
+                <p class="mt-2">
+                  <span class="sr-only"> Bisa Nego </span>
+
+                  <span class="tracking-wider text-gray-900"> Rp.98.000.0000 </span>
+                </p>
+              </div>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="group block overflow-hidden">
+              <img
+                src="img/panter.jpg"
                 alt=""
                 class="h-[350px] w-full object-cover transition duration-500 group-hover:scale-105 sm:h-[450px]"
               />
@@ -476,7 +524,7 @@
           <li>
             <a href="#" class="group block overflow-hidden">
               <img
-                src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80"
+                src="img/mobilio 2.jpg"
                 alt=""
                 class="h-[350px] w-full object-cover transition duration-500 group-hover:scale-105 sm:h-[450px]"
               />
@@ -485,7 +533,7 @@
                 <h3
                   class="text-xs text-gray-700 group-hover:underline group-hover:underline-offset-4"
                 >
-                  Basic Tee
+                  Body mobilio
                 </h3>
 
                 <p class="mt-2">
@@ -500,7 +548,7 @@
           <li>
             <a href="#" class="group block overflow-hidden">
               <img
-                src="https://images.unsplash.com/photo-1523381210434-271e8be1f52b?ixlib=rb-1.2.1&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1770&q=80"
+                src="img/mobilio.jpg"
                 alt=""
                 class="h-[350px] w-full object-cover transition duration-500 group-hover:scale-105 sm:h-[450px]"
               />
@@ -519,7 +567,7 @@
                 </p>
               </div>
             </a>
-          </li>
+          </li>     
         </ul>
       </div>
     </div>
@@ -543,10 +591,10 @@
     <div class="grid grid-cols-1 gap-8 sm:grid-cols-2">
       <div>
         <p>
-          <span class="text-xs tracking-wide text-gray-500 uppercase"> Call us </span>
+          <span class="text-xs tracking-wide text-gray-500 uppercase"> Hubungi Nomer Di Bawah </span>
 
           <a href="#" class="block text-2xl font-medium text-gray-900 hover:opacity-75 sm:text-3xl">
-            0123456789
+            0857-3311-1197
           </a>
         </p>
 
@@ -594,60 +642,22 @@
             </a>
           </li>
 
-          <li>
-            <a
-              href="#"
-              rel="noreferrer"
-              target="_blank"
-              class="text-gray-700 transition hover:opacity-75"
-            >
-              <span class="sr-only">Twitter</span>
+        <span class="sr-only">WhatsApp</span>
 
-              <svg class="size-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path
-                  d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"
-                />
-              </svg>
-            </a>
-          </li>
+<svg xmlns="http://www.w3.org/2000/svg" 
+     viewBox="0 0 24 24"
+     class="size-6"
+     fill="currentColor">
+  <path d="M12 0C5.373 0 0 5.373 0 12c0 2.115.545 4.223 1.58 6.078L0 24l6.145-1.555A11.95 11.95 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zM12 22c-1.94 0-3.8-.518-5.43-1.498l-.39-.236L3 23l.73-3.243-.255-.416A9.99 9.99 0 012 12C2 6.486 6.486 2 12 2s10 4.486 10 10-4.486 10-10 10zm5.2-8.432c-.284-.142-1.676-.828-1.936-.922-.26-.095-.45-.143-.64.143-.19.284-.748.923-.916 1.113-.168.19-.336.213-.62.07-.284-.142-1.204-.445-2.296-1.42-1.085-.96-1.816-2.137-2.032-2.42-.21-.284-.022-.437.12-.58.124-.123.284-.32.426-.48.142-.16.19-.28.284-.47.095-.19.047-.355-.023-.497-.07-.142-.64-1.54-.88-2.11-.23-.55-.467-.48-.64-.49l-.546-.01c-.19 0-.49.07-.748.355C6.07 7.15 5.4 7.85 5.4 9.25c0 1.4 1.02 2.75 1.16 2.94.142.19 2.013 3.07 4.884 4.31.68.293 1.213.47 1.63.6.685.218 1.31.187 1.803.113.55-.08 1.692-.69 1.93-1.36.24-.67.24-1.24.167-1.36-.07-.12-.258-.19-.54-.34z"/>
+</svg>
 
-          <li>
-            <a
-              href="#"
-              rel="noreferrer"
-              target="_blank"
-              class="text-gray-700 transition hover:opacity-75"
-            >
-              <span class="sr-only">GitHub</span>
 
-              <svg class="size-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path
-                  fill-rule="evenodd"
-                  d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"
-                  clip-rule="evenodd"
-                />
-              </svg>
-            </a>
-          </li>
 
-          <li>
-            <a
-              href="#"
-              rel="noreferrer"
-              target="_blank"
-              class="text-gray-700 transition hover:opacity-75"
-            >
-              <span class="sr-only">Dribbble</span>
+        
+         
+         
 
-              <svg class="size-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path
-                  fill-rule="evenodd"
-                  d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10c5.51 0 10-4.48 10-10S17.51 2 12 2zm6.605 4.61a8.502 8.502 0 011.93 5.314c-.281-.054-3.101-.629-5.943-.271-.065-.141-.12-.293-.184-.445a25.416 25.416 0 00-.564-1.236c3.145-1.28 4.577-3.124 4.761-3.362zM12 3.475c2.17 0 4.154.813 5.662 2.148-.152.216-1.443 1.941-4.48 3.08-1.399-2.57-2.95-4.675-3.189-5A8.687 8.687 0 0112 3.475zm-3.633.803a53.896 53.896 0 013.167 4.935c-3.992 1.063-7.517 1.04-7.896 1.04a8.581 8.581 0 014.729-5.975zM3.453 12.01v-.26c.37.01 4.512.065 8.775-1.215.25.477.477.965.694 1.453-.109.033-.228.065-.336.098-4.404 1.42-6.747 5.303-6.942 5.629a8.522 8.522 0 01-2.19-5.705zM12 20.547a8.482 8.482 0 01-5.239-1.8c.152-.315 1.888-3.656 6.703-5.337.022-.01.033-.01.054-.022a35.318 35.318 0 011.823 6.475 8.4 8.4 0 01-3.341.684zm4.761-1.465c-.086-.52-.542-3.015-1.659-6.084 2.679-.423 5.022.271 5.314.369a8.468 8.468 0 01-3.655 5.715z"
-                  clip-rule="evenodd"
-                />
-              </svg>
-            </a>
-          </li>
+          
         </ul>
       </div>
 
@@ -725,3 +735,4 @@
 
   </body>
 </html>
+
